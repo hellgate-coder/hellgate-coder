@@ -68,6 +68,16 @@ Data and business analyst focused on turning complex datasets into clear recomme
 
 </details>
 
+## AI for Business coursework (Fall 2026)
+
+- **Prompt engineering:** system and user prompts, few-shot examples, structured output, and reasoning models
+- **RAG & context engineering:** chunking, embeddings, vector databases, hybrid search, re-ranking, and RAG evaluation
+- **Fine-tuning:** supervised fine-tuning, and when to use it over prompting or RAG
+- **LLM architecture:** transformers, autoregressive text generation, and diffusion models for images
+- **Agentic systems:** single- and multi-agent design, workflow patterns (sequential, parallel, conditional, iterative), and human oversight
+- **AI operations:** model and cost management, and monitoring for continuous improvement
+- **Tools:** Dify chatflows and workflows, and Google AI Studio
+
 ## Featured projects
 
 | Project | What it does |
