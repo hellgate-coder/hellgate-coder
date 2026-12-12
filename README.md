@@ -8,17 +8,48 @@ Data and business analyst focused on turning complex datasets into clear recomme
 
 ## Skills
 
-**Programming:** [Python](https://github.com/hellgate-coder/youtube-spotify-data-analysis) · Java · Data structures · Algorithms · Object-oriented design · Linux programming
+**Languages:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**Data & AI:** SQL & database management · Data warehousing & data mining · Artificial intelligence · Probability & statistics · [Data visualization (Chart.js)](https://github.com/hellgate-coder/chartjs-dashboard) · [AI-assisted apps](https://github.com/hellgate-coder/finance-ai-platform)
+**Data & analytics:**
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white)
 
-**Web & software:** [Web technologies & React](https://github.com/hellgate-coder/react-dashboard) · Software engineering · Mobile application development · Cloud computing · Internet of Things · E-commerce
+**Databases & cloud:**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 
-**Systems & core CS:** Operating systems · Computer networks · Computer organization · Compiler design · Formal languages & automata · Digital logic design
+**AI & machine learning:**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 
-**Business & professional:** Managerial economics & financial analysis · Total quality management · Technical presentation · Professional communication
+**Web & tools:**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 
-**Projects:** Industry-oriented mini project · Major project
+**Core CS & business:** Data structures · Algorithms · Object-oriented design · Operating systems · Computer networks · Software engineering · Internet of Things · Cloud computing · Data warehousing & data mining · Probability & statistics · Managerial economics & financial analysis · Total quality management
 
 <details>
 <summary>Full B.Tech coursework</summary>
@@ -29,7 +60,7 @@ Data and business analyst focused on turning complex datasets into clear recomme
 
 **Systems & core CS:** Operating systems (with lab) · Computer networks (with lab) · Computer organization · Compiler design · Formal languages & automata theory · Digital logic design · Electronic devices & circuits · Mathematical foundations of computer science
 
-**Software, web & emerging tech:** Software engineering · Web technologies (with lab) · Mobile application development (with lab) · Cloud computing · Internet of Things (with lab) · E-commerce · Semantic web & social networks · Introduction to communication engineering
+**Software, web & emerging tech:** Software engineering · Web technologies (with lab) · Cloud computing · Internet of Things (with lab) · E-commerce · Semantic web & social networks · Introduction to communication engineering
 
 **Math, science & business:** Mathematics I & II · Applied physics & chemistry (with labs) · Basic electrical engineering (with lab) · Engineering graphics & modeling · Managerial economics & financial analysis · Total quality management · Maintenance & safety engineering · Environmental science
 
