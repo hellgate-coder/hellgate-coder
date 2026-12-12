@@ -2,16 +2,40 @@
 
 Data and business analyst focused on turning complex datasets into clear recommendations. M.S. Information Systems candidate at Central Michigan University (Business Data Analytics, SAP, and AI).
 
+**Education**
+- **M.S. Information Systems**, Central Michigan University (Expected Dec 2026), GPA 3.89/4.0
+- **B.Tech Computer Science & Engineering**, Vidya Jyothi Institute of Technology (JNTUH), First Class (2024)
+
 ## Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+**Programming:** [Python](https://github.com/hellgate-coder/youtube-spotify-data-analysis) · Java · Data structures · Algorithms · Object-oriented design · Linux programming
+
+**Data & AI:** SQL & database management · Data warehousing & data mining · Artificial intelligence · Probability & statistics · [Data visualization (Chart.js)](https://github.com/hellgate-coder/chartjs-dashboard) · [AI-assisted apps](https://github.com/hellgate-coder/finance-ai-platform)
+
+**Web & software:** [Web technologies & React](https://github.com/hellgate-coder/react-dashboard) · Software engineering · Mobile application development · Cloud computing · Internet of Things · E-commerce
+
+**Systems & core CS:** Operating systems · Computer networks · Computer organization · Compiler design · Formal languages & automata · Digital logic design
+
+**Business & professional:** Managerial economics & financial analysis · Total quality management · Technical presentation · Professional communication
+
+**Projects:** Industry-oriented mini project · Major project
+
+<details>
+<summary>Full B.Tech coursework</summary>
+
+**Programming:** Python programming · Java programming · Programming for Problem Solving I & II (with labs) · Data structures · Design & analysis of algorithms · Object-oriented analysis & design · Linux programming
+
+**Data & AI:** Database management systems (with lab) · Advanced databases · Data warehousing & data mining (with lab) · Artificial intelligence · Probability & statistics · Quantitative methods & logical reasoning
+
+**Systems & core CS:** Operating systems (with lab) · Computer networks (with lab) · Computer organization · Compiler design · Formal languages & automata theory · Digital logic design · Electronic devices & circuits · Mathematical foundations of computer science
+
+**Software, web & emerging tech:** Software engineering · Web technologies (with lab) · Mobile application development (with lab) · Cloud computing · Internet of Things (with lab) · E-commerce · Semantic web & social networks · Introduction to communication engineering
+
+**Math, science & business:** Mathematics I & II · Applied physics & chemistry (with labs) · Basic electrical engineering (with lab) · Engineering graphics & modeling · Managerial economics & financial analysis · Total quality management · Maintenance & safety engineering · Environmental science
+
+**Professional & project:** Professional, English, and advanced communication · Personality development & behavioural skills · Technical seminar & presentation · Industry-oriented mini project · Major project
+
+</details>
 
 ## Featured projects
 
