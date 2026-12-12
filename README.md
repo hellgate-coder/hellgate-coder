@@ -93,6 +93,10 @@ Data and business analyst focused on turning complex datasets into clear recomme
 - Built an ETL pipeline and data-validation framework that kept data integrity at 99.9% across patient records and diagnostic results.
 - Built a RAG pipeline with GPT-4o and ChromaDB reaching 92% retrieval accuracy on large document collections.
 
+## Professional development
+
+- **McKinsey.org Forward Program** (Core Skills), completed Dec 2026: problem solving, executive communication, adaptability, and generative AI use, including prompt design and human-in-the-loop validation. 15 hours of content.
+
 ## Certifications
 
 Google Data Analytics Professional · Microsoft Certified: Data Analyst Associate · Tableau Certified Data Analyst · AWS Certified Cloud Practitioner
